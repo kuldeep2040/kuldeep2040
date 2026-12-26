@@ -1,15 +1,13 @@
 <h2><img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30"/> नमस्ते (Namaste)🙏🏻, I'm Kuldeep Singh! <img src="https://media.giphy.com/media/12oufCB0MyZ1Go/giphy.gif" width="50"></h2>
-<img align='right' src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="230">
+<img align='right' src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="230">
 <p><em>Software Engineer at <a href="https://www.finacplus.com//">FinacPlus
-</a><img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> 
+<!-- </a><img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30">  -->
 </em></p>
 
 [![LinkedIn: kuldeep2040](https://img.shields.io/badge/-kuldeep2040-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/kuldeep2040/)](https://www.linkedin.com/in/kuldeep2040/)
 ![GitHub followers](https://img.shields.io/github/followers/kuldeep2040?label=Follow&style=social)
 [![Twitter Follow](https://img.shields.io/twitter/follow/keep_si97160?label=Follow)](https://twitter.com/intent/follow?screen_name=keep_si97160)
 [![Instagram: kuldeeps.exe](https://img.shields.io/badge/-@kuldeeps.exe-E4405F?style=flat-square&logo=instagram&logoColor=white&link=https://www.instagram.com/kuldeeps.exe)](https://www.instagram.com/kuldeeps.exe)
-
-<!-- [![website](https://img.shields.io/badge/Website-46a2f1.svg?&style=flat-square&logo=Google-Chrome&logoColor=white&link=https://anmolsingh.me/)](https://anmolsingh.me/) -->
 
 ### 📫 Like to meet me?
 
